@@ -1,0 +1,185 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Container */
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Light Theme */
+.light {
+  background: #f5f5f5;
+  color: black;
+  min-height: 100vh;
+}
+
+/* Dark Theme */
+.dark {
+  background: #1f1f1f;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Theme Button */
+.mode-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 22px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mode-btn:hover {
+  background: #388E3C;
+}
+
+/* Navigation */
+nav {
+  background: #333;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 15px;
+  gap: 40px;
+}
+
+.navbar li {
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: yellow;
+}
+
+.navbar .active {
+  color: yellow;
+}
+
+/* Header */
+header {
+  background: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Sections */
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+section p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+/* Contact Form */
+input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 15px 0;
+  border: 1px solid #999;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 18px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #388E3C;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* Dark Mode */
+.dark nav,
+.dark footer,
+.dark section {
+  background: #333;
+  color: white;
+}
+
+.dark section h2 {
+  color: #90EE90;
+}
+
+.dark input {
+  background: #555;
+  color: white;
+  border: 1px solid #888;
+}
+
+.dark input::placeholder {
+  color: #ddd;
+}
+
+.dark a {
+  color: white;
+}
+
+.dark .active {
+  color: yellow;
+}
